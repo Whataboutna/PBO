@@ -98,7 +98,7 @@ CREATE TABLE users (
 
 1. **SS Struktur Proyek & Referenced Libraries di VS Code**
    * Menampilkan panel Explorer (`GUI/`) dan **Java Projects → Referenced Libraries** yang memperlihatkan `mysql-connector-j-26.10.0.jar` sudah terpasang.
-   * ![SS Struktur VS Code](./ss_1.png)
+   * ![SS Struktur VS Code](./screenshot_1.png)
 
 2. **SS Database & Struktur Tabel di phpMyAdmin**
    * Menampilkan database `db_pbo_zodiac` beserta struktur kolom tabel `users` (`id`, `nama`, `tanggal_lahir`, `zodiak`).
