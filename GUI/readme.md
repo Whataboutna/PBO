@@ -110,23 +110,23 @@ CREATE TABLE users (
 
 4. **SS Validasi Input (Nama Kosong)**
    * Menampilkan dialog peringatan `JOptionPane` saat tombol ditekan dalam kondisi nama masih kosong.
-   * ![SS Validasi Nama Kosong](./ss_4.png)
+   * ![SS Validasi Nama Kosong](./ss_7.png)
 
 5. **SS Validasi Input (Tanggal Tidak Valid)**
    * Menampilkan pesan error di aplikasi saat memilih tanggal yang tidak valid (misalnya `31 Februari`).
-   * ![SS Validasi Tanggal](./ss_5.png)
+   * ![SS Validasi Tanggal](./ss_8.png)
 
 6. **SS Fitur "Cek Bintang" (Tanpa Simpan ke DB)**
    * Menampilkan hasil zodiak yang muncul di label hasil setelah menekan tombol **Cek Bintang**, dengan status belum disimpan.
-   * ![SS Cek Bintang](./ss_6.png)
+   * ![SS Cek Bintang](./ss_4.png)
 
 7. **SS Fitur "Hitung & Simpan" (Berhasil Masuk ke Riwayat)**
    * Menampilkan hasil zodiak, status berhasil disimpan, serta data baru yang langsung muncul di daftar **Riwayat di Database (`JList`)**.
-   * ![SS Hitung dan Simpan](./ss_7.png)
+   * ![SS Hitung dan Simpan](./ss_5.png)
 
 8. **SS Bukti Data Masuk di phpMyAdmin**
    * Menampilkan isi tabel `users` di `phpMyAdmin` setelah data disimpan melalui aplikasi Java.
-   * ![SS Data phpMyAdmin](./ss_8.png)
+   * ![SS Data phpMyAdmin](./ss_6.png)
 
 ---
 
